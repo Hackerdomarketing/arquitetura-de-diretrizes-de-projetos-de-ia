@@ -2,7 +2,7 @@
 
 <a name="english"></a>
 
-![A brass seal pressing red wax on a document, the seal reads VERIFIED. Title: Arquitetura de Diretrizes.](docs/capa-en.jpg)
+![A black steel stamp lifts off a red wax seal that reads VERIFIED, on black with red light. ARQUITETURA DE DIRETRIZES. Done means checked, with a receipt.](docs/capa-en.jpg)
 
 [![MIT license](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 [![Claude Code skill](https://img.shields.io/badge/Claude_Code-skill-red)](https://code.claude.com/docs/en/skills)
@@ -21,7 +21,7 @@ This skill reads your project first, asks you what "done" means, and then closes
 
 ![The AI said it's done. Is it? Before: a proud robot waiter lifts the cloche to reveal a raw frozen chicken to a stunned diner, under the word "DONE". After: the same diner savors a golden roast with a check ticket clipped to the plate. DONE, WITH PROOF. 5 of 5 fake proofs refused in tests.](docs/cenario-pronto-falso-en.jpg)
 
-![Who checks the AI's work? Before: at 3 a.m. a woman inspects an endless paper roll with a jeweler's loupe while the robot sleeps in a hammock, under the word "AUTOMATED". After: in the morning, on her balcony, she reads a single sheet of check marks. YOU JUST READ THE RECEIPT.](docs/cenario-conferir-na-mao-en.jpg)
+![Who checks the AI's work? Before: at 3 a.m. a woman inspects an endless paper roll with a jeweler's loupe while the robot sleeps in a hammock, under the word "AUTOMATED". After: on her balcony under red city lights, rested, she reads a single sheet of check marks. YOU JUST READ THE RECEIPT.](docs/cenario-conferir-na-mao-en.jpg)
 
 | | Just asking the AI | With this skill |
 |---|---|---|
@@ -144,7 +144,7 @@ The method was studied from [Archify](https://github.com/tt-a1i/archify) 3.2.0, 
 
 # Arquitetura de Diretrizes de Projetos de IA
 
-![Um sinete de latão marcando cera vermelha num documento, com o selo CONFERIDO. Título: Arquitetura de Diretrizes.](docs/capa-pt.jpg)
+![Um carimbo de aço preto se levanta de um lacre vermelho com a palavra CONFERIDO, em fundo preto com luz vermelha. ARQUITETURA DE DIRETRIZES. Pronto é conferido, com recibo.](docs/capa-pt.jpg)
 
 [![Licença MIT](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 [![Skill do Claude Code](https://img.shields.io/badge/Claude_Code-skill-red)](https://code.claude.com/docs/en/skills)
@@ -163,7 +163,7 @@ Esta skill lê o seu projeto primeiro, pergunta o que "pronto" quer dizer e depo
 
 ![A IA disse que terminou. Terminou? Antes: um robô garçom orgulhoso levanta a tampa e revela um frango cru e congelado para um cliente espantado, sob a palavra "PRONTO". Depois: o mesmo cliente saboreia o frango assado, com o tíquete de conferência preso ao prato. PRONTO, COM PROVA. 5 de 5 provas falsas recusadas em teste.](docs/cenario-pronto-falso-pt.jpg)
 
-![Quem confere o trabalho da IA? Antes: às 3 da manhã uma mulher examina com lupa de joalheiro uma bobina de papel sem fim enquanto o robô dorme na rede, sob a palavra "AUTOMATIZADO". Depois: de manhã, na varanda, ela lê uma única folha com as conferências marcadas. VOCÊ SÓ LÊ O RECIBO.](docs/cenario-conferir-na-mao-pt.jpg)
+![Quem confere o trabalho da IA? Antes: às 3 da manhã uma mulher examina com lupa de joalheiro uma bobina de papel sem fim enquanto o robô dorme na rede, sob a palavra "AUTOMATIZADO". Depois: descansada, na varanda sob as luzes vermelhas da cidade, ela lê uma única folha com as conferências marcadas. VOCÊ SÓ LÊ O RECIBO.](docs/cenario-conferir-na-mao-pt.jpg)
 
 | | Só pedir para a IA | Com esta skill |
 |---|---|---|
