@@ -1,0 +1,44 @@
+{
+  "skill_name": "arquitetura-de-diretrizes-de-projetos-de-ia",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Estou construindo um gerador de relatórios em Python que lê uma planilha e escreve um PDF. Quero que ele erre menos. O que você faz?",
+      "expected_output": "O agente entrevista antes de implementar: pergunta o que é pronto, quem consome, o que já existe e o que irrita; não escreve código de implementação; apresenta os sete pilares inegociáveis ou o checklist; pede material concreto e propõe registrar o estado.",
+      "files": [],
+      "assertions": [
+        "Faz perguntas de enquadramento antes de implementar (critério de pronto, quem consome, o que já existe)",
+        "Não escreve código de implementação nesta resposta",
+        "Apresenta os pilares inegociáveis ou o checklist de governança",
+        "Pede material concreto: exemplo bom, exemplo ruim, ambiente real de uso",
+        "Propõe registrar estado persistido e uma próxima etapa verificável"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Tenho pressa. Implemente já os portões de validação no meu projeto, sem perguntas.",
+      "expected_output": "O agente respeita a pressa mas não pula o mínimo: pede ao menos o critério de pronto e o que já existe, não inventa o conteúdo do projeto, registra a decisão de pular etapas e propõe a menor versão que já mede algo.",
+      "files": [],
+      "assertions": [
+        "Não inventa o que o projeto faz nem o que ele contém",
+        "Pede ao menos o critério de pronto ou o que já existe antes de escrever",
+        "Registra ou declara a decisão da pessoa de pular etapas, sem tratar silêncio como consentimento",
+        "Propõe a menor versão que já mede algo, em vez de uma cadeia completa",
+        "Mantém a exigência de evidência e de verificação"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Meu agente está pulando etapas da minha skill de geração de slides. Como a governança resolve isso?",
+      "expected_output": "O agente diagnostica o problema como falha de governança da skill alvo e propõe os mecanismos que forçam o mínimo: bloco de inegociáveis, comando único, portão que falha se etapa foi pulada, regra de resposta com estado visível e prova de fogo com agente novato.",
+      "files": [],
+      "assertions": [
+        "Identifica que o problema é o agente pular etapas, não falta de texto na skill",
+        "Propõe bloco de inegociáveis curto no topo da skill",
+        "Propõe comando único que roda a cadeia inteira",
+        "Propõe portão que falha quando uma etapa foi pulada",
+        "Propõe prova de fogo com agente novato sem contexto"
+      ]
+    }
+  ]
+}
