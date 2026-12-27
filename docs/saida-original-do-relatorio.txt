@@ -1,0 +1,19 @@
+# Proteções do projeto: relatorio-de-vendas
+
+Objetivo: Gerar o relatorio de vendas do mes
+Pronto quer dizer: O total bate com a planilha nos 3 meses de exemplo
+
+O que está pela metade:
+- Um só comando para conferir e entregar: ha um comando que gera, mas ele nao confere nada (onde conferi: README.md:3)
+
+O que falta:
+- Regra escrita do que é um resultado certo: nada diz o que um relatorio certo precisa ter
+- Conferências em fila, que param no primeiro erro: nenhuma conferencia roda antes de entregar
+- Teste no lugar onde o resultado vai ser usado: ninguem confere o total com a planilha verdadeira
+- Recibo do que foi conferido: nao fica registro do que foi conferido
+- Limite de tentativas de conserto: nada diz quando parar de tentar consertar
+- Resposta honesta (conferido não é o mesmo que aprovado): a IA pode dizer pronto sem ter conferido
+
+Resumo: 0 de 7 proteções prontas
+
+Próxima ação: Etapa 4: corrigir TODAS as 7 lacuna(s), em sequência, nesta ordem: Regra escrita do que é um resultado certo; Um só comando para conferir e entregar; Conferências em fila, que param no primeiro erro; Teste no lugar onde o resultado vai ser usado; Recibo do que foi conferido; Limite de tentativas de conserto; Resposta honesta (conferido não é o mesmo que aprovado). Nenhuma fica para depois sem autorização da pessoa.

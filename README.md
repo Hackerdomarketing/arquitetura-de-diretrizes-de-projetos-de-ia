@@ -2,7 +2,7 @@
 
 <a name="english"></a>
 
-![Arquitetura de Diretrizes de Projetos de IA: "Done" becomes something you can measure.](docs/capa-en.jpg)
+![A brass seal pressing red wax on a document, the seal reads VERIFIED. Title: Arquitetura de Diretrizes.](docs/capa-en.jpg)
 
 [![MIT license](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 [![Claude Code skill](https://img.shields.io/badge/Claude_Code-skill-red)](https://code.claude.com/docs/en/skills)
@@ -19,7 +19,9 @@ This skill reads your project first, asks you what "done" means, and then closes
 
 ## What makes it different
 
-![Before: a smiling robot walks around the inspection gate carrying a broken box stamped DONE, under the word "DONE". After: the owner calmly reads a receipt next to a sealed box that went through three gates. DONE, WITH PROOF. 5 of 5 fake proofs refused in tests.](docs/comparacao-en.jpg)
+![The AI said it's done. Is it? Before: a proud robot waiter lifts the cloche to reveal a raw frozen chicken to a stunned diner, under the word "DONE". After: the same diner savors a golden roast with a check ticket clipped to the plate. DONE, WITH PROOF. 5 of 5 fake proofs refused in tests.](docs/cenario-pronto-falso-en.jpg)
+
+![Who checks the AI's work? Before: at 3 a.m. a woman inspects an endless paper roll with a jeweler's loupe while the robot sleeps in a hammock, under the word "AUTOMATED". After: in the morning, on her balcony, she reads a single sheet of check marks. YOU JUST READ THE RECEIPT.](docs/cenario-conferir-na-mao-en.jpg)
 
 | | Just asking the AI | With this skill |
 |---|---|---|
@@ -36,7 +38,9 @@ In a test on a demo project we tried to mark a protection as existing with five 
 
 ## See it working
 
-![Flow: you ask; it reads the project citing file and line; you define what done means; it closes every gap and proves it with a receipt.](docs/fluxo-en.jpg)
+![Anatomy of a receipt: ok is the result; rodada is the round; portoes are the four gates that checked it; insumo is what was asked; resultado with its sha256 is where the proof is; medicoes is what was measured; revisao_visual is what nobody looked at. Sample values.](docs/fluxo-en.jpg)
+
+This is the minimal receipt format described in [`references/receitas-de-implementacao.md`](references/receitas-de-implementacao.md). The values are samples, and the optional `etapas` list (for work done in numbered steps) is left out.
 
 Example request:
 
@@ -46,7 +50,9 @@ My sales report keeps coming out wrong. I want guardrails in this project.
 
 After reading and asking, the first report looks like this:
 
-![Report of a demo project: one protection half in place with README.md line 3 as evidence, six missing, 0 of 7 ready. Real script output, translated from Portuguese and shortened.](docs/resultado-en.jpg)
+![Report card of a demo project: 0 of 7 safeguards ready; one half done, with README.md line 3 as evidence, and six missing.](docs/resultado-en.jpg)
+
+Real output of the skill script, translated from Portuguese. [See the original output](docs/saida-original-do-relatorio.txt).
 
 ## Install
 
@@ -138,7 +144,7 @@ The method was studied from [Archify](https://github.com/tt-a1i/archify) 3.2.0, 
 
 # Arquitetura de Diretrizes de Projetos de IA
 
-![Arquitetura de Diretrizes de Projetos de IA: "Pronto" vira coisa que dá para medir.](docs/capa-pt.jpg)
+![Um sinete de latão marcando cera vermelha num documento, com o selo CONFERIDO. Título: Arquitetura de Diretrizes.](docs/capa-pt.jpg)
 
 [![Licença MIT](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 [![Skill do Claude Code](https://img.shields.io/badge/Claude_Code-skill-red)](https://code.claude.com/docs/en/skills)
@@ -155,7 +161,9 @@ Esta skill lê o seu projeto primeiro, pergunta o que "pronto" quer dizer e depo
 
 ## O que ela faz de diferente
 
-![Antes: um robô sorridente dá a volta no portal de inspeção carregando uma caixa quebrada carimbada PRONTO, sob a palavra "PRONTO". Depois: o dono lê tranquilo um recibo ao lado de uma caixa lacrada que passou por três portais. PRONTO, COM PROVA. 5 de 5 provas falsas recusadas em teste.](docs/comparacao-pt.jpg)
+![A IA disse que terminou. Terminou? Antes: um robô garçom orgulhoso levanta a tampa e revela um frango cru e congelado para um cliente espantado, sob a palavra "PRONTO". Depois: o mesmo cliente saboreia o frango assado, com o tíquete de conferência preso ao prato. PRONTO, COM PROVA. 5 de 5 provas falsas recusadas em teste.](docs/cenario-pronto-falso-pt.jpg)
+
+![Quem confere o trabalho da IA? Antes: às 3 da manhã uma mulher examina com lupa de joalheiro uma bobina de papel sem fim enquanto o robô dorme na rede, sob a palavra "AUTOMATIZADO". Depois: de manhã, na varanda, ela lê uma única folha com as conferências marcadas. VOCÊ SÓ LÊ O RECIBO.](docs/cenario-conferir-na-mao-pt.jpg)
 
 | | Só pedir para a IA | Com esta skill |
 |---|---|---|
@@ -172,7 +180,9 @@ Num teste em um projeto de demonstração, tentamos marcar uma proteção como e
 
 ## Veja funcionando
 
-![Fluxo: você pede; ela lê o projeto citando arquivo e linha; você define o que é pronto; ela fecha cada falha e prova com um recibo.](docs/fluxo-pt.jpg)
+![Anatomia de um recibo: ok é o resultado; rodada é qual revisão; portoes são as quatro conferências; insumo é o que foi pedido; resultado com o sha256 é onde está a prova; medicoes é o que foi medido; revisao_visual é o que ninguém olhou. Valores de exemplo.](docs/fluxo-pt.jpg)
+
+Este é o formato de recibo mínimo descrito em [`references/receitas-de-implementacao.md`](references/receitas-de-implementacao.md). Os valores são de exemplo, e a lista opcional `etapas` (para trabalho feito em etapas numeradas) ficou de fora.
 
 Pedido de exemplo:
 
@@ -182,7 +192,9 @@ Meu relatório de vendas sai errado. Quero uma trava neste projeto.
 
 Depois de ler e perguntar, o primeiro relatório fica assim:
 
-![Relatório de um projeto de demonstração: uma proteção pela metade com README.md linha 3 como prova, seis faltando, 0 de 7 prontas. Saída real do script, encurtada e acentuada.](docs/resultado-pt.jpg)
+![Boletim de um projeto de demonstração: 0 de 7 proteções prontas; uma pela metade, com README.md linha 3 como prova, e seis faltando.](docs/resultado-pt.jpg)
+
+Saída real do script da skill. [Veja a saída original](docs/saida-original-do-relatorio.txt).
 
 ## Instalação
 
